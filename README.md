@@ -1,12 +1,6 @@
 # skill-name
 
-One sentence: what this skill does and why you would want it.
-
-## What it does
-
-- First thing it does
-- Second thing it does
-- Third thing it does
+Executive summary: what this skill does, who it helps and what you get, in two or three plain sentences.
 
 ## Install
 
